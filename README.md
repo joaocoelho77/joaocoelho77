@@ -1,5 +1,7 @@
 # João Pedro
 
+<p align="right"><b>English</b> · <a href="https://github.com/joaocoelho77/joaocoelho77/blob/main/README.pt-BR.md">Português</a></p>
+
 Data Science & AI student at PUC-SP. I turn data into decisions through dashboards and analysis, working daily with Python, SQL, Power BI and Excel.
 
 - 🔭 Interested in machine learning and predictive modeling
@@ -49,4 +51,3 @@ Data Science & AI student at PUC-SP. I turn data into decisions through dashboar
 ## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-pedro-coelho-818282280/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaopedrocoelho2006@gmail.com)

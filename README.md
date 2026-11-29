@@ -2,10 +2,10 @@
 
 Data Science & AI student at PUC-SP. I turn data into decisions through dashboards and analysis, working daily with Python, SQL, Power BI and Excel.
 
-- 🔭 Focused on data analysis, dashboards and predictive modeling
+- 🔭 Interested in machine learning and predictive modeling
 - 🗄️ Experience with relational and NoSQL databases
 - 📍 São Paulo, Brazil
-- 💼 Growth and Data Analysis Intern at Grupo Ultra Franquias
+- 💼 Growth & Data Analytics Intern at Grupo Ultra Franquias
 
 ## Tech Stack
 

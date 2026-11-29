@@ -1,14 +1,13 @@
-# João
+# João Pedro
 
-Estudante de Ciência de Dados e Inteligência Artificial (CDIA) na PUC-SP. Gosto de transformar dados em dashboards e análises que ajudam a tomar decisões. No dia a dia trabalho com Python, SQL, Power BI e Excel.
+Data Science & AI student at PUC-SP. I turn data into decisions through dashboards and analysis, working daily with Python, SQL, Power BI and Excel.
 
-- 🔭 Atuo com análise de dados, dashboards e modelagem preditiva
-- 📊 Tenho experiência com Power BI, SQL e Excel
-- 🗄️ Já trabalhei com bancos relacionais e NoSQL (SQLite e MongoDB)
-- 📍 São Paulo, Brasil
-- 💼 Buscando oportunidades de estágio na área de Dados e IA
+- 🔭 Focused on data analysis, dashboards and predictive modeling
+- 🗄️ Experience with relational and NoSQL databases
+- 📍 São Paulo, Brazil
+- 💼 Growth and Data Analysis Intern at Grupo Ultra Franquias
 
-## Tecnologias que uso
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -19,7 +18,7 @@ Estudante de Ciência de Dados e Inteligência Artificial (CDIA) na PUC-SP. Gost
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white)
 
-## Onde me encontrar
+## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-pedro-coelho-818282280/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaopedrocoelho2006@gmail.com)

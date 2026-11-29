@@ -18,6 +18,35 @@ Data Science & AI student at PUC-SP. I turn data into decisions through dashboar
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white)
 
+## Selected Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/joaocoelho77/dashboard-ordens-servico-powerbi"><b>Service Orders Dashboard</b></a><br>
+<sub>Power BI dashboard and automated alerts to monitor service orders at a real HVAC company.</sub><br><br>
+<code>Power BI</code> <code>Excel</code> <code>Automation</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/joaocoelho77/mortalidade-aves-ml"><b>Poultry Mortality Prediction</b></a><br>
+<sub>Machine learning models to predict mortality in broiler chicken flocks using real farm data.</sub><br><br>
+<code>Python</code> <code>scikit-learn</code> <code>Elastic Net</code> <code>Lasso</code> <code>Ridge</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/joaocoelho77/ajuda-humanitaria-perfis-paises"><b>Humanitarian Aid Country Profiles</b></a><br>
+<sub>Clustering 167 countries into need profiles to help prioritize humanitarian aid.</sub><br><br>
+<code>Python</code> <code>Pandas</code> <code>scikit-learn</code> <code>Clustering</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/joaocoelho77/sgbd-catalogo-livros"><b>Book Catalog Database</b></a><br>
+<sub>Relational database for a book catalog and user registration in a reader community.</sub><br><br>
+<code>SQL</code> <code>Python</code> <code>Jupyter</code>
+</td>
+</tr>
+</table>
+
 ## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-pedro-coelho-818282280/)

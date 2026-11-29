@@ -1,4 +1,4 @@
-# João Pedro
+# João Pedro Coelho
 
 <p align="right"><b>English</b> · <a href="https://github.com/joaocoelho77/joaocoelho77/blob/main/README.pt-BR.md">Português</a></p>
 

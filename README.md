@@ -7,7 +7,7 @@ Data Science & AI student at PUC-SP. I turn data into decisions through dashboar
 - 🔭 Interested in machine learning and predictive modeling
 - 🗄️ Experience with relational and NoSQL databases
 - 📍 São Paulo, Brazil
-- 💼 Growth & Data Analytics Intern at Grupo Ultra Franquias
+- 💼 Strategy & Growth Analytics Intern at Grupo Ultra Franquias
 
 ## Tech Stack
 

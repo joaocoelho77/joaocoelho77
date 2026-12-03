@@ -7,7 +7,7 @@ Estudante de Ciência de Dados e IA na PUC-SP. Transformo dados em decisões com
 - 🔭 Interesse em machine learning e modelagem preditiva
 - 🗄️ Experiência com bancos de dados relacionais e NoSQL
 - 📍 São Paulo, Brasil
-- 💼 Estagiário de Growth & Data Analytics no Grupo Ultra Franquias
+- 💼 Estagiário de Estratégia e Growth Analytics no Grupo Ultra Franquias
 
 ## Tecnologias
 
